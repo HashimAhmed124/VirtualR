@@ -125,7 +125,7 @@ The website is fully responsive and optimized for:
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/your-username/virtualr-landing-page.git
+git clone https://github.com/HashimAhmed124/VirtualR.git
 ```
 
 ### 2. Navigate to the project
